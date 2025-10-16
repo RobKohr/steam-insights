@@ -1,3 +1,11 @@
+This was related to this youtube video:
+www.youtube.com/watch?v=qiNv3qv-YbU
+
+Which released this source data:
+https://github.com/NewbieIndieGameDev/steam-insights
+
+I copied it here, and maybe will stand up a web service for querying it.
+
 # Steam Catalog Insights (October 2024)
 This repository contains CSV files exported from a SQL database of video game data, covering categories, descriptions, game details, genres, promotional materials, reviews, SteamSpy insights, and tags.
 
